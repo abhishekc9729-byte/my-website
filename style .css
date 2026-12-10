@@ -1,0 +1,166 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Design */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Form and Table Box */
+.form-box,
+.table-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+form input,
+#search {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+form input:focus,
+#search:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37,99,235,0.3);
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+/* Add Student Button */
+#submitBtn {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Total Students */
+h3 {
+    margin: 15px 0;
+    color: #172554;
+}
+
+/* Table */
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    background: white;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+/* Table Hover */
+tbody tr:hover {
+    background: #f1f5f9;
+}
+
+/* Edit Button */
+.edit {
+    background: #16a34a;
+    margin: 3px;
+}
+
+/* Delete Button */
+.delete {
+    background: #dc2626;
+    margin: 3px;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .form-box,
+    .table-box {
+        padding: 15px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
